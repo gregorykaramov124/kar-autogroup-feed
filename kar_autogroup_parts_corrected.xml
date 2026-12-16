@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cardealer>
+  <lastupdate>2026-12-16T23:19:13Z</lastupdate>
+  <classifieds>
+    <classified>
+      <unique_id>Car-00000001</unique_id>
+      <title>Δισκόπλακες Εμπρός STARK 280mm για Renault Mégane IV (2016–2024)</title>
+      <description>Καινούργιες εμπρός δισκόπλακες STARK διαμέτρου 280mm, κατάλληλες για Renault Mégane IV μοντέλα 2016–2024. Κωδικός ανταλλακτικού SKBD-0020288.</description>
+      <category_id>150</category_id>
+      <price>45</price>
+      <aftermarket_number>SKBD-0020288</aftermarket_number>
+      <condition>Καινούριο</condition>
+      <dealersonly>false</dealersonly>
+      <makemodels>
+        <makemodel>
+          <make>Renault</make>
+          <model>Megane</model>
+          <yearfrom>2016</yearfrom>
+          <yearto>2024</yearto>
+        </makemodel>
+      </makemodels>
+      <photos>
+        <photo>https://static.car.gr/59383763_0_b.jpg</photo>
+        <photo>https://static.car.gr/59383763_1_b.jpg</photo>
+      </photos>
+    </classified>
+    <classified>
+      <unique_id>Car-00000002</unique_id>
+      <title>Δισκόπλακες Πίσω για Renault Mégane IV FTE 260mm (2016–2024) – 9082889</title>
+      <description>Καινούργιες πίσω δισκόπλακες FTE διαμέτρου 260mm για Renault Mégane IV μοντέλα 2016–2024. Κωδικός 9082889.</description>
+      <category_id>150</category_id>
+      <price>40</price>
+      <aftermarket_number>9082889</aftermarket_number>
+      <condition>Καινούριο</condition>
+      <dealersonly>false</dealersonly>
+      <makemodels>
+        <makemodel>
+          <make>Renault</make>
+          <model>Megane</model>
+          <yearfrom>2016</yearfrom>
+          <yearto>2024</yearto>
+        </makemodel>
+      </makemodels>
+      <photos>
+        <photo>https://static.car.gr/59383856_0_b.jpg</photo>
+        <photo>https://static.car.gr/59383856_1_b.jpg</photo>
+      </photos>
+    </classified>
+    <classified>
+      <unique_id>Car-00000003</unique_id>
+      <title>Τακάκια Φρένων Εμπρός για Renault Mégane IV (2016–2024) VALEO</title>
+      <description>Καινούργια εμπρός τακάκια φρένων VALEO για Renault Mégane IV μοντέλα 2016–2024. Κωδικός 301641.</description>
+      <category_id>158</category_id>
+      <price>25</price>
+      <aftermarket_number>301641</aftermarket_number>
+      <condition>Καινούριο</condition>
+      <dealersonly>false</dealersonly>
+      <makemodels>
+        <makemodel>
+          <make>Renault</make>
+          <model>Megane</model>
+          <yearfrom>2016</yearfrom>
+          <yearto>2024</yearto>
+        </makemodel>
+      </makemodels>
+      <photos>
+        <photo>https://static.car.gr/59383907_0_b.jpg</photo>
+        <photo>https://static.car.gr/59383907_1_b.jpg</photo>
+      </photos>
+    </classified>
+    <classified>
+      <unique_id>Car-00000004</unique_id>
+      <title>Τακάκια Φρένων Πίσω για Renault Mégane IV (2016–2024) VALEO</title>
+      <description>Καινούργια Πισω τακάκια φρένων VALEO για Renault Mégane IV μοντέλα 2016–2024. Κωδικός 301474.</description>
+      <category_id>158</category_id>
+      <price>23</price>
+      <aftermarket_number>301474</aftermarket_number>
+      <condition>Καινούριο</condition>
+      <makemodels>
+        <makemodel>
+          <make>Renault</make>
+          <model>Megane</model>
+          <yearfrom>2016</yearfrom>
+          <yearto>2024</yearto>
+        </makemodel>
+      </makemodels>
+      <photos>
+        <photo>https://static.car.gr/59383971_0_b.jpg</photo>
+        <photo>https://static.car.gr/59383971_1_b.jpg</photo>
+      </photos>
+    </classified>
+    <classified>
+      <unique_id>Car-00000005</unique_id>
+      <title>Ζαντολάστιχα 4*100 195/55/16 (τεσσάρων εποχών ) 2 (2025) 2 (2021) σε άριστη κατάσταση</title>
+      <description>πωλούνται ζαντολάστιχα 195/55/16 4*100 με ελαστικα (nexen dot 1125 (2025) 2τμχ και τα αλλα 2 Nokian dot 3221, (2021) σε άριστη κατάσταση με αρκετό τακούνι , τα άλλα είναι σαν καινούργια. βγήκαν από Renault Clio , μπαίνουν και σε άλλα αυτοκίνητα. ΤΙΜΗ ΕΛΑΦΡΩΣ ΣΥΖΗΤΗΣΙΜΗ</description>
+      <category_id>389</category_id>
+      <price>180</price>
+      <condition>Μεταχειρισμένο</condition>
+      <makemodels>
+        <makemodel>
+          <make>Renault</make>
+          <model>clio</model>
+          <yearfrom>2014</yearfrom>
+          <yearto>2020</yearto>
+        </makemodel>
+      </makemodels>
+      <photos>
+        <photo>https://static.car.gr/59384225_5_b.jpg</photo>
+        <photo>https://static.car.gr/59384225_6_b.jpg</photo>
+        <photo>https://static.car.gr/59384225_7_b.jpg</photo>
+      </photos>
+    </classified>
+  </classifieds>
+</cardealer>
